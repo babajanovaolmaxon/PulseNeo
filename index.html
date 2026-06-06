@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AuraHealth System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1 class="main-title">AuraHealth: Smart Balans</h1>
+
+    <div class="container">
+        <div class="card">
+            <h2>Suv Balansi Kalkulyatori</h2>
+            <p>Vazningiz va bugun necha soat jismoniy faol bo'lganingizga qarab aniq suv miqdorini bilib oling.</p>
+            
+            <input type="number" id="suvVazn" placeholder="Vazningiz (kg da)">
+            <input type="number" id="suvSport" placeholder="Sport soati (masalan: 1.5)">
+            
+            <button onclick="hisoblaSuv()">Normani hisoblash</button>
+            <div id="suvNatija" class="result"></div>
+        </div>
+
+        <div class="card">
+            <h2>Uyqu Sifati va Tiklanish</h2>
+            <p>Necha soat uxladingiz va uyg'onganda o'zingizni qanday his qildingiz? Tizim sizga diagnoz qo'yadi.</p>
+            
+            <input type="number" id="uyquSoat" placeholder="Necha soat uxladingiz?">
+            <select id="uyquHolat">
+                <option value="">Uyg'ongandagi holat...</option>
+                <option value="tetik">Juda tetik va baquvvat ⚡️</option>
+                <option value="charchoq">Hali ham charchagan va uyqisiragan 😴</option>
+            </select>
+            
+            <button onclick="tahlilUyqu()">Uyquni tahlil qilish</button>
+            <div id="uyquNatija" class="result"></div>
+        </div>
+
+        <div class="card">
+            <h2>Kofein va Yurak Himoyachisi</h2>
+            <p>Bugun ichgan kofe yoki energetik ichimliklaringiz miqdorini kiriting, xavfsizlik darajasini tekshiramiz.</p>
+            
+            <input type="number" id="kofeFinjon" placeholder="Necha finjon kofe ichdingiz?">
+            
+            <button onclick="tekshirKofein()">Kofeinni tekshirish</button>
+            <div id="kofeNatija" class="result"></div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
